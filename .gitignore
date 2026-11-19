@@ -94,3 +94,9 @@ backend/data/
 backend/evidence/
 .demo-runtime/
 .firemex-runtime/
+
+# --- Cloud licensing & SaaS service ---
+cloud/server
+cloud/secrets/
+*.ed25519.key
+
